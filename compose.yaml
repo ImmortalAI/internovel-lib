@@ -1,0 +1,7 @@
+﻿services:
+  internovel-backend:
+    image: internovel-backend
+    build:
+      context: .
+      dockerfile: internovel-backend/Dockerfile
+
